@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GradLink — Sign In | Kingsley University</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e5fae7259d6d365===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#34146C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#4B2E83',
+        'on-primary-container': '#F6EDFF',
+        'secondary': '#6A5293',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EBDCFF',
+        'on-secondary-container': '#250B4B',
+        'tertiary': '#372700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#533C00',
+        'on-tertiary-container': '#FFEFD4',
+        'gold': '#735C00',
+        'on-gold': '#FFFFFF',
+        'gold-container': '#FFE088',
+        'on-gold-container': '#241A00',
+        'gold-accent': '#D4AF37',
+        'gold-soft': '#FFEFCC',
+        'lavender': '#6052A6',
+        'on-lavender': '#FFFFFF',
+        'lavender-container': '#E6DEFF',
+        'on-lavender-container': '#1B0261',
+        'background': '#FDF7FF',
+        'on-background': '#1D1927',
+        'surface': '#FDF7FF',
+        'surface-dim': '#DFD7EA',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F1FF',
+        'surface-container': '#F3EAFE',
+        'surface-container-high': '#EDE5F8',
+        'surface-container-highest': '#E7DFF3',
+        'on-surface': '#1D1927',
+        'surface-variant': '#E8DFEE',
+        'on-surface-variant': '#494551',
+        'outline': '#7B7582',
+        'outline-variant': '#CBC4D2',
+        'inverse-surface': '#322E3D',
+        'inverse-on-surface': '#F6EEFF',
+        'inverse-primary': '#D2BBFF',
+        'success': '#1B6B44',
+        'on-success': '#FFFFFF',
+        'success-container': '#D4F5E2',
+        'on-success-container': '#0B3D24',
+        'warning': '#855800',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEBBE',
+        'on-warning-container': '#332000',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD5',
+        'on-error-container': '#930009',
+        'shadow': '#1D1927',
+        'scrim': '#1D1927',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Editorial Showcase -->
+    <section class="lg:col-span-6 bg-primary text-on-primary p-10 lg:p-12 flex flex-col justify-between relative overflow-hidden">
+      <div class="relative z-10 flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDY1N81BrGZ--l6ZmKtz1klBv8oI_Dl6AYQq6ouqqvcs2Wu2-Xy9z-ElW5gFJDSEOMaPiSFG-AxYDjtzDLEl3uzJmQogGdp-cKAPaNRdzZ4mx_ca26_qB4n4L_eP6NWCcexCfZt74OjrFPjkI-jdhuTmHvc86SRka29UtAI1l769vzh41g4cJnjXCc_RMm4KUaKQrgbW6gdmY5VxxxEsKPWOSD4f-NuUtdlpesvLnQIjlp6aAJNKtql" alt="GradLink Kingsley University emblem" class="w-11 h-11 rounded-lg object-cover border border-gold-accent/50 bg-surface-container-lowest" data-stitch-original-src="2e4838c61675acef===../../images/gradlink_logo.jpg">
+        <div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary block">GradLink</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-inverse-primary uppercase tracking-wider">Kingsley University</span>
+        </div>
+      </div>
+
+      <div class="relative z-10 my-8 flex flex-col gap-6 max-w-lg">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-gold-container tracking-wide">Connect • Track • Thrive</span>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-on-primary text-balance">
+          Your campus alumni network and placement tracker, all in one place.
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-primary-container text-pretty">
+          Connect with verified Kingsley University graduates, book 1:1 mentorship sessions, and track live placement outcomes.
+        </p>
+
+        <div class="rounded-xl overflow-hidden border border-inverse-primary/25 shadow-lg bg-primary-container/60">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3R0gxiJAOaW35RHe00zq7Uh4ZojxgO20cKWQ3iyplBE6AGpTGrGafUH3_s9DPBrz3OytAB1P5P9IkZfsVByROkt4LjGIsKPEK1w3eXpLrTTKEcJUEZpg9ZP2PuLeoc8K8Di28HL69LyHiCFtgVKaoxi5kVnYLI1oAnF8ygrpw0dlpjZEeE8B_vFh6lNRWfFlqiYRSJL3MXKgZ_A4-n6ZZMyumUt2ahHF8F7DcKx0ME_YpLsKwVWhrgGKskw" alt="Kingsley University campus at golden hour" class="w-full h-56 object-cover" data-stitch-original-src="149c8a542c06aff7===../../images/login_campus_hero.jpg">
+        </div>
+      </div>
+
+      <div class="relative z-10 grid grid-cols-3 gap-4 pt-6 border-t border-inverse-primary/20">
+        <div>
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-container tabular-nums">2.5K+</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary-container">Verified Alumni</p>
+        </div>
+        <div>
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-container tabular-nums">92%</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary-container">Placement Rate</p>
+        </div>
+        <div>
+          <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-gold-container tabular-nums">150+</p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary-container">Hiring Partners</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Glassmorphic Auth Card -->
+    <section class="lg:col-span-6 bg-surface-container-low flex items-center justify-center p-8 lg:p-12 relative overflow-hidden">
+      <div class="w-full max-w-md bg-surface-container-lowest/90 backdrop-blur-md rounded-2xl border border-outline-variant/40 p-8 shadow-sm flex flex-col gap-6 relative z-10">
+        <header class="flex flex-col items-center text-center gap-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDY1N81BrGZ--l6ZmKtz1klBv8oI_Dl6AYQq6ouqqvcs2Wu2-Xy9z-ElW5gFJDSEOMaPiSFG-AxYDjtzDLEl3uzJmQogGdp-cKAPaNRdzZ4mx_ca26_qB4n4L_eP6NWCcexCfZt74OjrFPjkI-jdhuTmHvc86SRka29UtAI1l769vzh41g4cJnjXCc_RMm4KUaKQrgbW6gdmY5VxxxEsKPWOSD4f-NuUtdlpesvLnQIjlp6aAJNKtql" alt="GradLink emblem" class="w-14 h-14 rounded-xl object-cover border border-outline-variant/40 shadow-sm" data-stitch-original-src="2e4838c61675acef===../../images/gradlink_logo.jpg">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">GradLink</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Connect • Track • Thrive</p>
+        </header>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Portal role" class="grid grid-cols-3 p-1 rounded-lg bg-surface-container border border-outline-variant/40 gap-1">
+            <button role="tab" id="role-student" aria-selected="true" tabindex="0" onclick="selectRole(&#39;student&#39;, this)" class="role-tab px-3 py-2 rounded-md bg-surface-container-lowest text-primary shadow-sm font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Student</span>
+            </button>
+            <button role="tab" id="role-alumni" aria-selected="false" tabindex="-1" onclick="selectRole(&#39;alumni&#39;, this)" class="role-tab px-3 py-2 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Alumni</span>
+            </button>
+            <button role="tab" id="role-officer" aria-selected="false" tabindex="-1" onclick="selectRole(&#39;officer&#39;, this)" class="role-tab px-3 py-2 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Officer</span>
+            </button>
+          </div>
+        </div>
+
+        <form class="flex flex-col gap-5" onsubmit="return false;">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email Address</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-outline absolute left-3.5 pointer-events-none">mail</span>
+              <input id="email-input" type="email" value="aarav.mehta@kingsley.edu" placeholder="aarav.mehta@kingsley.edu" inputmode="email" class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant pl-11 pr-4 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <!-- COMPONENT: input-field-password -->
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+              <a href="#forgot" data-design-text-token="label-sm" class="font-label text-label-sm text-primary hover:underline">Forgot password?</a>
+            </div>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-outline absolute left-3.5 pointer-events-none">lock</span>
+              <input id="password-input" type="password" value="kingsley2026" autocomplete="current-password" placeholder="Enter your password" class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant pl-11 pr-11 py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change">
+              <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-3 text-outline hover:text-on-surface">
+                <span id="eye-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-primary-container active:scale-[0.98] transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Log In</span>
+          </button>
+        </form>
+
+        <div class="relative flex items-center py-1">
+          <div class="flex-grow border-t border-outline-variant/60"></div>
+          <span data-design-text-token="label-sm" class="px-3 font-label text-label-sm text-on-surface-variant uppercase">or continue with</span>
+          <div class="flex-grow border-t border-outline-variant/60"></div>
+        </div>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-2.5 px-5 py-2.5 rounded-full bg-lavender-container text-on-lavender-container font-label text-label-lg border border-outline-variant/60 hover:bg-secondary-container active:scale-[0.98] transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">school</span>
+          <span data-design-text-token="label-lg">Kingsley University SSO</span>
+        </button>
+
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-center text-on-surface-variant">
+          Don&#39;t have an account? <a href="#signup" class="text-primary font-semibold hover:underline">Sign Up</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function selectRole(role, btn) {
+      document.querySelectorAll('.role-tab').forEach(el => {
+        el.setAttribute('aria-selected', 'false');
+        el.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        el.classList.add('text-on-surface-variant');
+      });
+      btn.setAttribute('aria-selected', 'true');
+      btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btn.classList.remove('text-on-surface-variant');
+
+      const email = document.getElementById('email-input');
+      if (role === 'student') email.value = 'aarav.mehta@kingsley.edu';
+      if (role === 'alumni') email.value = 'ananya.menon22@alumni.kingsley.edu';
+      if (role === 'officer') email.value = 'placements@kingsley.edu';
+    }
+
+    function togglePassword() {
+      const input = document.getElementById('password-input');
+      const icon = document.getElementById('eye-icon');
+      input.type = input.type === 'password' ? 'text' : 'password';
+      icon.textContent = input.type === 'password' ? 'visibility' : 'visibility_off';
+    }
+  </script>
+
+
+</body></html>

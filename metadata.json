@@ -1,0 +1,6 @@
+{
+  "name": "GradLink — Kingsley University",
+  "description": "Campus alumni network, 1:1 mentorship booking, and live placement tracker for Kingsley University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

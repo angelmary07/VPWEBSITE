@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #34146C;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #4B2E83;
+  --color-on-primary-container: #F6EDFF;
+  --color-secondary: #6A5293;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #EBDCFF;
+  --color-on-secondary-container: #250B4B;
+  --color-tertiary: #372700;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #533C00;
+  --color-on-tertiary-container: #FFEFD4;
+  --color-gold: #735C00;
+  --color-on-gold: #FFFFFF;
+  --color-gold-container: #FFE088;
+  --color-on-gold-container: #241A00;
+  --color-gold-accent: #D4AF37;
+  --color-gold-soft: #FFEFCC;
+  --color-lavender: #6052A6;
+  --color-on-lavender: #FFFFFF;
+  --color-lavender-container: #E6DEFF;
+  --color-on-lavender-container: #1B0261;
+  --color-background: #FDF7FF;
+  --color-on-background: #1D1927;
+  --color-surface: #FDF7FF;
+  --color-surface-dim: #DFD7EA;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8F1FF;
+  --color-surface-container: #F3EAFE;
+  --color-surface-container-high: #EDE5F8;
+  --color-surface-container-highest: #E7DFF3;
+  --color-on-surface: #1D1927;
+  --color-surface-variant: #E8DFEE;
+  --color-on-surface-variant: #494551;
+  --color-outline: #7B7582;
+  --color-outline-variant: #CBC4D2;
+  --color-inverse-surface: #322E3D;
+  --color-inverse-on-surface: #F6EEFF;
+  --color-inverse-primary: #D2BBFF;
+  --color-success: #1B6B44;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D4F5E2;
+  --color-on-success-container: #0B3D24;
+  --color-warning: #855800;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFEBBE;
+  --color-on-warning-container: #332000;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD5;
+  --color-on-error-container: #930009;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Raleway", system-ui, sans-serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-label: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  --text-display-lg: 44px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 32px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 600;
+
+  --text-title-sm: 14px;
+  --text-title-sm--line-height: 20px;
+  --text-title-sm--letter-spacing: 0.1px;
+  --text-title-sm--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0.1px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.2px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.3px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.4px;
+  --text-label-sm--font-weight: 600;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
